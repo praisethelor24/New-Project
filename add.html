@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESPAM SHMS</title>
+  <link rel="stylesheet" href="add.css">
+  <link rel="stylesheet" href="header.css">
+</head>
+<body>
+  <header>
+    <div class="left">
+      <img src="20250724_121018.png" alt="image.png" width="70px">
+        <h1>ESPAM FORMATION UNIVERSITY</h1>
+        <p>Student Health Management System</p>
+    </div>
+    <div class="nav">
+      <div class="arrow-left icon"></div>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="check.html">Check</a></li>
+        <li><a href="">About</a></li>
+        <li><a href="">Contact</a></li>
+        <li><a href="">Logout</a></li>
+      </ul>
+    </div>
+  </header>
+  <p class="message"></p>
+  <h2>Add New Info</h2>
+  <form action="" class="form">
+    <ul>
+      <li>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name">
+        </div>
+      </li>
+      <li>
+        <div class="field">
+          <label for="matric">Matric Number</label>
+          <input type="text" id="matric">
+        </div>
+      </li>
+      <li>
+        <div class="field">
+          <label for="level">Level</label>
+          <input type="text" id="level">
+        </div>
+      </li>
+      <li>
+        <div class="field">
+          <label for="department">Department</label>
+          <input type="text" id="department">
+        </div>
+      </li>
+      <li>
+        <div class="field">
+          <label for="age">Age</label>
+          <input type="number" min="15" max="22" id="age">
+        </div>
+      </li>
+    </ul>
+    <button type="button" onclick="display()
+    const messages = document.querySelector('.message');
+    messages.classList.add('messages');
+    " class="btn">
+      Submit
+    </button>
+  </form>
+  <footer>
+    <p>
+      &copy; 2025 ESPAM FORMATION UNIVERSITY. <br>
+      All rights reserved.
+    </p>
+  </footer>
+</body>
+<script>
+  studentData = [];
+
+  function display(){
+    const inputElement = document.querySelector('#name');
+    const studentName = inputElement.value;
+    if (studentName === '') {
+      alert('Please enter a name.');
+      return;
+    }
+    const matricElement = document.querySelector('#matric');
+    const studentMatric = matricElement.value;
+    if (studentMatric === '') {
+      alert('Please enter a matric number.');
+      return;
+    }
+
+    const levelElement = document.querySelector('#level');
+    const studentLevel = levelElement.value;
+    if (studentLevel === '') {
+      alert('Please enter a level.');
+      return;
+    }
+
+    const departmentElement = document.querySelector('#department');
+    const studentDepartment = departmentElement.value;
+    if (studentDepartment === '') {
+      alert('Please enter a department.');
+      return;
+    }
+
+    const ageElement = document.querySelector('#age');
+    const studentAge = ageElement.value;
+    if (studentAge === '' || isNaN(studentAge) || studentAge < 15 || studentAge > 22) {
+      alert('Please enter a valid age.');
+      return;
+    }
+    
+    studentData.push({
+      name: studentName,
+      matric: studentMatric,
+      level: studentLevel,
+      department: studentDepartment,
+      age: studentAge
+    });
+
+    console.log(studentData);
+
+    localStorage.setItem('studentData', JSON.stringify(studentData));
+
+
+    document.querySelector('.form').addEventListener('submit', (event) => {
+      event.preventDefault();
+    });
+
+    setTimeout(function (){
+      document.querySelector('.message').innerHTML = '';
+      document.querySelector('.message').classList.add('fade-out');
+    },
+    3000)
+
+    document.querySelector('.message').innerHTML = `${studentName} added successfully!`;
+
+    inputElement.value = '';
+    levelElement.value = '';
+    departmentElement.value = '';
+    ageElement.value = '';
+  };
+
+  document.querySelector('.btn').addEventListener('click', () => {
+    console.log('Data added successfully!');
+  });
+</script>
+</html>

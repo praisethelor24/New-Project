@@ -1,0 +1,75 @@
+header{
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: #ffffff;
+  padding: 40px;
+  text-align: center;
+  align-items: center;
+  border-top-left-radius: 200px;
+  border-top-right-radius: 200px;
+  border-bottom-left-radius: 300px;
+  border-bottom-right-radius: 300px;
+}
+header .left{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: blue;
+}
+header .left .img{
+  margin-right: 15px;
+}
+.arrow-left.icon {
+  color: #000;
+  position: absolute;
+  margin-left: 3px;
+  margin-top: 10px;
+  width: 16px;
+  height: 1px;
+  background-color: currentColor;
+}
+
+.arrow-left.icon:before {
+  content: '';
+  position: absolute;
+  left: 1px;
+  top: -5px;
+  width: 10px;
+  height: 10px;
+  border-top: solid 1px currentColor;
+  border-right: solid 1px currentColor;
+  -webkit-transform: rotate(-135deg);
+          transform: rotate(-135deg);
+}
+header .left p{
+  font-style: italic;
+  font-size: 20px;
+  margin-top: -20px;
+  text-align: left;
+  font-weight: bold;
+  color: #7C6FF8;
+  opacity: 60%;
+}
+header .nav ul{
+  list-style: none;
+  padding: 0;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  word-break: break-all;
+}
+header .nav ul li a{
+  margin: 0 15px;
+  text-decoration: none;
+  color: #ffffff;
+}
+header .nav ul li a:hover{
+  /*text-shadow: 5px 6px 7px blue;*/
+  background-color: #00f2fe;
+  border: 1px solid blue;
+  color: blue;
+  padding: 5px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}

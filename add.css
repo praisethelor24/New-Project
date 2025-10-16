@@ -1,0 +1,72 @@
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: blue;
+}
+.message{
+  text-align: center;
+  color: #00f2fe;
+  font-weight: bold;
+  font-size: 1.2em;
+  margin-top: 20px;
+  opacity: 1;
+  transition: opacity 1s ease-out;
+  border-radius: 5px;
+}
+.fade-out {
+  opacity: 0;
+}
+h2{
+  text-align: center;
+  color: #ffffff;
+  margin-top: 50px;
+}
+form{
+  justify-self: center;
+  display: flex;
+  flex-direction: column;
+}
+form ul li{
+  color: #ffffff;
+}
+form .field{
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+form label{
+  margin: 10px 0 5px 0;
+  font-weight: bold;
+  color: #ffffff;
+  font-size: 18px;
+  text-align: left;
+}
+form input{
+  padding: 8px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  width: 300px;
+  background:  linear-gradient(to right, #4facfe, #00f2fe);
+}
+button{
+  padding: 10px 14px;
+  background:  linear-gradient(to right, #4facfe, #00f2fe);
+  color: blue;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  align-self: center;
+  border-radius: 15px;
+}
+button:hover{
+  background:  blue;
+  color: #00f2fe;
+  border: 1px solid #00f2fe;
+}
+footer{
+  text-align: center;
+  font-size: small;
+  color: #ffffff;
+  margin-top: 50px;
+}

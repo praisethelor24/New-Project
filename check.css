@@ -1,0 +1,25 @@
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: blue;
+}
+table{
+  border: #00f2fe 2px solid;
+  border-collapse: collapse;
+  width: 100%;
+  padding: 20px 20px;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin: 20px auto;
+  justify-self: center;
+  max-width: 70%;
+}
+table th, table td{
+  border: #00f2fe 2px solid;
+  padding: 10px;
+  text-align: center;
+}
+table .data{
+  color: #f2f2f2;
+}
