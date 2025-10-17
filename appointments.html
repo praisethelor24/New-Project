@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESPAM SHMS</title>
+  <link rel="stylesheet" href="add.css">
+  <link rel="stylesheet" href="header.css">
+  <style>
+    /* Specific styles for appointments.html */
+    .form .field label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    form .field .input::placeholder{
+      font-style: italic;
+      color: #00f2fe;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="left">
+      <img src="20250724_121018.png" alt="image.png" width="70px">
+        <h1>ESPAM FORMATION UNIVERSITY</h1>
+        <p>Student Health Management System</p>
+    </div>
+    <div class="nav">
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="check.html">Check</a></li>
+        <li><a href="">About</a></li>
+        <li><a href="">Contact</a></li>
+        <li><a href="">Logout</a></li>
+      </ul>
+    </div>
+  </header>
+  <p class="message"></p>
+  <h2>Add New Info</h2>
+  <form action="" class="form">
+    <ul>
+      <li>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name">
+        </div>
+      </li>
+      <li>
+        <div class="field">
+          <label for="date">Date</label>
+          <input type="date" id="date">
+        </div>
+      </li>
+      <li>
+        <div class="field">
+          <label for="time">Time</label>
+          <input type="time" id="time">
+        </div>
+      </li>
+      <li>
+        <div class="field">
+          <label for="reason">Reason</label>
+          <input type="text" id="reason">
+        </div>
+      </li>
+      <li>
+        <div class="field">
+          <label for="timesofvisit">Times of Visit</label>
+          <input type="text" id="timesofvisit">
+        </div>
+      </li>
+    </ul>
+    <button type="submit" class="btn">Add Appointment</button>
+  </form>
+  <footer>
+    <p>
+      &copy; 2025 ESPAM FORMATION UNIVERSITY. <br>
+      All rights reserved.
+    </p>
+  </footer>
+</body>
+<script>
+  const form = document.querySelector('.form');
+  const messageEl = document.querySelector('.message');
+
+  form.addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    let appointments = [];
+
+    const name = document.getElementById('name').value;
+    const date = document.getElementById('date').value;
+    const time = document.getElementById('time').value;
+    const reason = document.getElementById('reason').value;
+    const timesofvisit = document.getElementById('timesofvisit').value;
+
+    if (name && date && time && reason && timesofvisit) {
+      messageEl.textContent = 'Appointment added successfully!';
+      messageEl.style.color = 'green';
+      form.reset();
+    } else {
+      messageEl.textContent = 'Please fill in all fields.';
+      messageEl.style.color = 'red';
+    }
+
+    appointments.push({
+      name,
+      date,
+      time,
+      reason,
+      timesofvisit
+    });
+
+    console.log(appointments);
+  });
+
+  setTimeout(function (){
+      document.querySelector('.message').innerHTML = '';
+      document.querySelector('.message').classList.add('fade-out');
+    },
+    3000)
+</script>
+</html>
