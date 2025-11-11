@@ -1,0 +1,83 @@
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-attachment: scroll;
+  background-image: url(Desktop\ -\ 9.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+.message{
+  text-align: center;
+  color: #00f2fe;
+  font-weight: bold;
+  font-size: 1.2em;
+  margin-top: 20px;
+  opacity: 1;
+  transition: opacity 1s ease-out;
+  border-radius: 5px;
+}
+.fade-out {
+  opacity: 0;
+}
+h2{
+  text-align: center;
+  color: #210fc4;
+  margin-top: 50px;
+}
+form{
+  justify-self: center;
+  display: flex;
+  flex-direction: column;
+}
+form ul li{
+  color: #210fc4;
+}
+form .field{
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+form label{
+  margin: 10px 0 5px 0;
+  font-weight: bold;
+  color: #210fc4;
+  font-size: 18px;
+  text-align: left;
+}
+form input{
+  padding: 8px;
+  border: 1px solid#00f2fe;
+  border-radius: 7px;
+  width: 300px;
+  background:  #5d5fef;
+}
+button{
+  padding: 10px 14px;
+  color:  #210fc4;
+  border: #210fc4 2px solid;
+  background-color: #ffffff;
+  cursor: pointer;
+  text-align: center;
+  align-self: center;
+  border-radius: 15px;
+}
+button:hover{
+  background:  blue;
+  color: #ffffff;
+  border: 1px solid #00f2fe;
+  padding: 10px 14px;
+}
+footer{
+  text-align: center;
+  font-size: small;
+  color: #210fc4;
+  margin-top: 50px;
+}
+
+.here{
+  text-align: center;
+  margin-top: 15px;
+}

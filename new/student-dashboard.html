@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard – Health System</title>
+  <link rel="stylesheet" href="shms.css" />
+</head>
+<body>
+  <header>
+    <h1>👩‍🎓 Student Health Dashboard</h1>
+    <nav>
+      <ul>
+        <li><a href="#profile">My Profile</a></li>
+        <li><a href="#appointments">Appointments</a></li>
+        <li><a href="#records">Medical History</a></li>
+        <li><a href="#prescriptions">Prescriptions</a></li>
+        <li><a href="shms-studentlogin.html">Logout</a></li> <!--Logout link here-->
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="profile">
+      <h2>Health Profile</h2>
+      <div id="healthProfile">
+        <!-- Profile data will be loaded here -->
+      </div>
+    </section>
+
+    <section id="appointments">
+      <h2>My Appointments</h2>
+      <form id="appointmentForm">
+        <label for="reason">Reason for Visit</label>
+        <input type="text" id="reason" name="reason" required />
+        <label for="date">Preferred Date</label>
+        <input type="date" id="date" name="preferredDate" required />
+        <button type="submit" class="button">Request Appointment</button>
+      </form>
+      <div id="appointmentList">
+        <!-- Appointments will be listed here -->
+      </div>
+    </section>
+
+    <section id="records">
+      <h2>Medical History</h2>
+      <div id="recordList">
+        <!-- Medical records will be listed here -->
+      </div>
+    </section>
+
+    <section id="prescriptions">
+      <h2>Prescriptions</h2>
+      <div id="prescriptionList">
+        <!-- Prescriptions will be listed here -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Student Health Management System</p>
+  </footer>
+
+  <script src="student.js"></script>
+</body>
+</html>

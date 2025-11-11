@@ -3,26 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="stylesheet" href="home.css">
-  <link rel="stylesheet" href="header.css">
+  <title>ESPAM Formation University | Login</title>
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <header>
-    <div class="left">
-      <img src="20250724_121018.png" alt="image.png" width="70px">
-        <h1>ESPAM FORMATION UNIVERSITY</h1>
-        <p>Student Health Management System</p>
+
+  <section>
+    <div class="login-container">
+      <div class="form-box">
+        <h1 class="title-bar">Please Fill The Form To Login</h1>
+
+        <div class="role-selection">
+          <label>
+            <input type="checkbox" id="adminCheck"> ADMIN
+          </label>
+          <label>
+            <input type="checkbox" id="studentCheck"> STUDENT
+          </label>
+        </div>
+
+        <form id="loginForm">
+          <input type="email" id="email" placeholder="Email" required>
+          <div class="password-box">
+            <input type="password" id="password" placeholder="Password" required>
+            <span id="togglePassword" class="eye">&#128065;</span>
+          </div>
+          <button type="submit" class="login-btn">Login</button>
+        </form>
+
+        <p class="signup-text">Are you a new Student? 
+          <a href="#" class="signup-link">Sign UP</a>
+        </p>
+      </div>
+      
     </div>
-    <div class="nav">
-      <ul>
-        <li><a href="home.html">Home</a></li>
-        <li><a href="check.html">Check</a></li>
-        <li><a href="">About</a></li>
-        <li><a href="">Contact</a></li>
-        <li><a href="">Logout</a></li>
-      </ul>
-    </div>
-  </header>
+  </section>
+    <footer>
+      <p>All rights reserved by ESPAM FORMATION UNIVERSITY.</p>
+    </footer>
+  
+
+  <script src="./script.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,48 @@
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-attachment: scroll;
+  background-image: url(Desktop\ -\ 9.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+h2{
+  text-align: center;
+  color: #210fc4;
+  margin-top: 50px;
+}
+.student-data{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+}
+table{
+  border: #210fc4 2px solid;
+  border-collapse: collapse;
+  width: 100%;
+  padding: 20px 40px;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin: 20px auto;
+  justify-self: center;
+  max-width: 70%;
+}
+table th, table td{
+  border: #210fc4 2px solid;
+  padding: 10px;
+  text-align: center;
+}
+table .data, thead{
+  color: #210fc4;
+}
+footer{
+  text-align: center;
+  font-size: small;
+  color: #210fc4;
+  margin-top: 50px;
+}
