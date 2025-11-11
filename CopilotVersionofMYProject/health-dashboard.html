@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Health Staff Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <div class="card layout">
+      <nav class="nav">
+        <a class="active">Pending</a>
+        <a href="#all">All Appointments</a>
+        <a id="logoutBtn" href="#">Logout</a>
+      </nav>
+
+      <section class="main-panel">
+        <h2>Health Official</h2>
+        <p class="small">Manage appointment requests, add notes and generate reports.</p>
+
+        <div class="info">
+          <h3>Pending Requests</h3>
+          <div id="allAppointments"></div>
+        </div>
+
+        <div style="margin-top:12px" class="actions">
+          <button id="generate" class="btn ghost">Generate Report</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

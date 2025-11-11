@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <div class="card layout">
+      <nav class="nav">
+        <a class="active">Profile</a>
+        <a href="#appointments">My Appointments</a>
+        <a href="#prescriptions">Prescriptions</a>
+        <a id="logoutBtn" href="#">Logout</a>
+      </nav>
+
+      <section class="main-panel">
+        <h2 id="studentName">Student Name</h2>
+        <p class="small" id="studentEmail">email@example.com</p>
+
+        <div class="card-row">
+          <div class="info">
+            <h3>Prescriptions</h3>
+            <ul id="prescriptions"></ul>
+          </div>
+
+          <div class="info">
+            <h3>Book an appointment</h3>
+            <form id="bookForm">
+              <label class="label">Date</label>
+              <input type="date" id="apptDate" required />
+              <label class="label">Time</label>
+              <input type="time" id="apptTime" required />
+              <label class="label">Reason</label>
+              <textarea id="apptReason" rows="3" placeholder="Short reason (optional)"></textarea>
+              <div style="margin-top:10px"><button class="btn primary">Request appointment</button></div>
+            </form>
+          </div>
+        </div>
+
+        <hr />
+        <div id="appointmentsList"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
